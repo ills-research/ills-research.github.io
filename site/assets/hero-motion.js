@@ -113,43 +113,43 @@
       modeFrequency: 7, modePhase: 0, splitPhase: 0,
       swellCenters: [.95, 3.28, 5.2], swellAmplitudes: [0, 0, 0]
     } },
-    { transition: 10, hold: 14, shape: {
+    { transition: 8, hold: 14, shape: {
       radialPhase: .2, secondaryPhase: .45, verticalPhase: .25, complexity: .53,
       shapeBlend: 1, brainBlend: 0, knotMix: .34, fission: .24, modeMix: .05,
       modeFrequency: 7, modePhase: .3, splitPhase: .55,
       swellCenters: [.95, 3.28, 5.2], swellAmplitudes: [.06, .05, .03]
     } },
-    { transition: 10, hold: 14, shape: {
+    { transition: 8, hold: 14, shape: {
       radialPhase: .55, secondaryPhase: 1.05, verticalPhase: .72, complexity: .82,
       shapeBlend: 1, brainBlend: 0, knotMix: .76, fission: .68, modeMix: .14,
       modeFrequency: 9, modePhase: .9, splitPhase: 1.25,
       swellCenters: [1.45, 3.62, 5.25], swellAmplitudes: [.12, .1, .08]
     } },
-    { transition: 12, hold: 22, shape: {
+    { transition: 9.6, hold: 22, shape: {
       radialPhase: .55, secondaryPhase: 1.05, verticalPhase: .72, complexity: .82,
       shapeBlend: 1, brainBlend: 1, knotMix: .76, fission: .68, modeMix: .14,
       modeFrequency: 9, modePhase: .9, splitPhase: 1.25,
       swellCenters: [1.45, 3.62, 5.25], swellAmplitudes: [.12, .1, .08]
     } },
-    { transition: 12, hold: 14, shape: {
+    { transition: 9.6, hold: 14, shape: {
       radialPhase: 1.15, secondaryPhase: 2.1, verticalPhase: 1.55, complexity: .82,
       shapeBlend: 1, brainBlend: 0, knotMix: .48, fission: .78, modeMix: .3,
       modeFrequency: 7, modePhase: 1.75, splitPhase: 2.35,
       swellCenters: [.72, 2.9, 5.4], swellAmplitudes: [.11, .14, .09]
     } },
-    { transition: 12, hold: 14, shape: {
+    { transition: 9.6, hold: 14, shape: {
       radialPhase: 2.05, secondaryPhase: 3.05, verticalPhase: 2.7, complexity: .78,
       shapeBlend: 1, brainBlend: 0, knotMix: .16, fission: .28, modeMix: .84,
       modeFrequency: 11, modePhase: 2.8, splitPhase: 3.7,
       swellCenters: [1.85, 4.1, 5.8], swellAmplitudes: [.15, .08, .12]
     } },
-    { transition: 12, hold: 14, shape: {
+    { transition: 9.6, hold: 14, shape: {
       radialPhase: 3.1, secondaryPhase: 4.15, verticalPhase: 3.85, complexity: .84,
       shapeBlend: 1, brainBlend: 0, knotMix: .88, fission: .62, modeMix: .46,
       modeFrequency: 9, modePhase: 4.05, splitPhase: 4.75,
       swellCenters: [.55, 3.25, 4.85], swellAmplitudes: [.1, .13, .12]
     } },
-    { transition: 12, hold: 12, shape: {
+    { transition: 9.6, hold: 12, shape: {
       radialPhase: 3.8, secondaryPhase: 5.1, verticalPhase: 4.65, complexity: .04,
       shapeBlend: 0, brainBlend: 0, knotMix: 0, fission: 0, modeMix: 0,
       modeFrequency: 7, modePhase: 0, splitPhase: 5.7,
