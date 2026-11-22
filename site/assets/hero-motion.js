@@ -107,7 +107,7 @@
   // Hold each silhouette long enough to read as it rotates, then ease to the
   // next one. The 90-second camera orbit is independent of this shape cycle.
   const shapeSequence = [
-    { transition: 0, hold: 12, shape: {
+    { transition: 0, hold: 6, shape: {
       radialPhase: 0, secondaryPhase: 0, verticalPhase: 0, complexity: .04,
       shapeBlend: 0, brainBlend: 0, knotMix: 0, fission: 0, modeMix: 0,
       modeFrequency: 7, modePhase: 0, splitPhase: 0,
