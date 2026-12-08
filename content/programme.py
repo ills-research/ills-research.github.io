@@ -61,7 +61,7 @@ def render_axis_papers(fr: bool, prefix: str, axis_slug: str, papers: list) -> s
 def render(fr: bool, prefix: str) -> str:
     axes = FR_AXES if fr else AXES
     assets = escape(f'{prefix}assets/', quote=True)
-    title = 'Programme scientifique' if fr else 'Research programme'
+    title = 'Programme scientifique' if fr else 'Research program'
     intro = (
         'Comment concevoir des systèmes d’apprentissage fiables malgré l’incertitude ? Dans quatre axes '
         'complémentaires, l’ILLS étudie les fondements de l’apprentissage automatique, l’IA générative digne '
